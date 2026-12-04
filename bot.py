@@ -4,7 +4,7 @@ import time
 import telebot
 from telebot import types
 
-BOT_TOKEN = "9081506933:AAGuhvjFRzOWgtXQt6OcbvHtzk4PX2is72Y"
+BOT_TOKEN = "9081506933:AAFuoJW3S6ZwswLZXNmKEu_NpdjrcwfQY30"
 
 # Имя файла со списком разрешённых Telegram ID (по одному ID на строку)
 ALLOWED_USERS_FILE = "users.txt"
